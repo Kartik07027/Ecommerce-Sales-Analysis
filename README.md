@@ -20,7 +20,6 @@ This project analyzes e-commerce sales data using Python.
 6. Monthly Sales Analysis
 
 ## Visualizations
-The project generates:
 - Monthly Sales Chart
 - Category-wise Revenue Chart
 - Product-wise Revenue Chart
@@ -28,11 +27,11 @@ The project generates:
 
 ## How to Run
 1. Install Python.
-2. Install requirements.
-3. Run main.py.
-
-## Dataset
-Sample e-commerce sales dataset.
+2. Install required libraries using:
+   pip install -r requirements.txt
+3. Run:
+   python main.py
 
 ## Author
 Kartik
+
